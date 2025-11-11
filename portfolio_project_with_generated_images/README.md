@@ -1,0 +1,1 @@
+Projeto com imagens geradas automaticamente. Use as imagens em /images/ proj1.png, proj2.png, proj3.png.
